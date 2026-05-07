@@ -1,0 +1,673 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8D7700F82224ED2C65E02775 /* Pods_Good_Trade_Training.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 327707D9C4BBAECB49E5591F /* Pods_Good_Trade_Training.framework */; };
+		C116905F2CC7C193001B04A0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C116905E2CC7C193001B04A0 /* AppDelegate.swift */; };
+		C11690612CC7C193001B04A0 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690602CC7C193001B04A0 /* SceneDelegate.swift */; };
+		C11690632CC7C193001B04A0 /* MainTapeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690622CC7C193001B04A0 /* MainTapeViewController.swift */; };
+		C11690682CC7C196001B04A0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C11690672CC7C196001B04A0 /* Assets.xcassets */; };
+		C11690792CC7DB77001B04A0 /* FactoryButtonAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690782CC7DB77001B04A0 /* FactoryButtonAnimation.swift */; };
+		C116907B2CC7E066001B04A0 /* FactoryLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C116907A2CC7E066001B04A0 /* FactoryLabel.swift */; };
+		C116907D2CC7E078001B04A0 /* ForTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = C116907C2CC7E078001B04A0 /* ForTextField.swift */; };
+		C116907F2CC7E0D8001B04A0 /* FactoryUITextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C116907E2CC7E0D8001B04A0 /* FactoryUITextView.swift */; };
+		C116908B2CC7E1B9001B04A0 /* ForTradindViewWEB API.swift in Sources */ = {isa = PBXBuildFile; fileRef = C116908A2CC7E1B9001B04A0 /* ForTradindViewWEB API.swift */; };
+		C116908F2CC7E24A001B04A0 /* TradeMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = C116908E2CC7E24A001B04A0 /* TradeMetrics.swift */; };
+		C11690932CC7E34E001B04A0 /* CalendarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690922CC7E34E001B04A0 /* CalendarViewController.swift */; };
+		C11690952CC7E36E001B04A0 /* RiskViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690942CC7E36E001B04A0 /* RiskViewController.swift */; };
+		C11690972CC7E390001B04A0 /* WatchListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690962CC7E390001B04A0 /* WatchListViewController.swift */; };
+		C11690992CC7E3AF001B04A0 /* ForecastViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690982CC7E3AF001B04A0 /* ForecastViewController.swift */; };
+		C11690A32CC7E48B001B04A0 /* WebTrading(View)ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690A22CC7E48B001B04A0 /* WebTrading(View)ViewController.swift */; };
+		C11690A52CC7E4BA001B04A0 /* AllNotesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690A42CC7E4BA001B04A0 /* AllNotesViewController.swift */; };
+		C11690A72CC7E4D2001B04A0 /* RedactNotesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690A62CC7E4D2001B04A0 /* RedactNotesViewController.swift */; };
+		C11690AF2CC7E598001B04A0 /* CitationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690AE2CC7E598001B04A0 /* CitationViewController.swift */; };
+		C11690C62CC81E01001B04A0 /* RandomCitation.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690C52CC81E01001B04A0 /* RandomCitation.swift */; };
+		C11690C82CC8EFE4001B04A0 /* CitationPresent.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11690C72CC8EFE4001B04A0 /* CitationPresent.swift */; };
+		C11D9B512CCA3CDA00D6CAD9 /* MakeHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11D9B502CCA3CDA00D6CAD9 /* MakeHeader.swift */; };
+		C11D9B532CCA3CF100D6CAD9 /* makeFooter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11D9B522CCA3CF100D6CAD9 /* makeFooter.swift */; };
+		C11D9B552CCA975A00D6CAD9 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C11D9B542CCA975A00D6CAD9 /* Launch Screen.storyboard */; };
+		C11D9B592CCAAF7600D6CAD9 /* BaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11D9B582CCAAF7600D6CAD9 /* BaseViewController.swift */; };
+		C123DEE32CE3A0B200C537FB /* Note+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = C123DEE12CE3A0B200C537FB /* Note+CoreDataClass.swift */; };
+		C123DEE42CE3A0B200C537FB /* Note+CoreDataProperties .swift in Sources */ = {isa = PBXBuildFile; fileRef = C123DEE22CE3A0B200C537FB /* Note+CoreDataProperties .swift */; };
+		C123DF252CE875DA00C537FB /* MainTapeCell+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = C123DF232CE875DA00C537FB /* MainTapeCell+CoreDataClass.swift */; };
+		C123DF262CE875DA00C537FB /* MainTapeCell+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = C123DF242CE875DA00C537FB /* MainTapeCell+CoreDataProperties.swift */; };
+		C123DF282CE88D6000C537FB /* RedactMainTape.swift in Sources */ = {isa = PBXBuildFile; fileRef = C123DF272CE88D6000C537FB /* RedactMainTape.swift */; };
+		C123DF2A2CEA435D00C537FB /* Animated.swift in Sources */ = {isa = PBXBuildFile; fileRef = C123DF292CEA435D00C537FB /* Animated.swift */; };
+		C16C61772D1975C400F3C7CE /* CustomCalendarCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C16C61762D1975B800F3C7CE /* CustomCalendarCell.swift */; };
+		C1EFD8512CE2578700233998 /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1EFD8502CE2578700233998 /* CoreDataManager.swift */; };
+		C1EFD8592CE26E4400233998 /* CoreDataModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C1EFD8572CE26E4400233998 /* CoreDataModel.xcdatamodeld */; };
+		C1F63E3A2CD8C2B9003CAEFF /* CustomTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1F63E392CD8C2B0003CAEFF /* CustomTableViewCell.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0460CB366A773790E9D4B13C /* Pods-Good Trade Training.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Good Trade Training.release.xcconfig"; path = "Target Support Files/Pods-Good Trade Training/Pods-Good Trade Training.release.xcconfig"; sourceTree = "<group>"; };
+		17C1787CAC9A2CE94DF7D429 /* Pods-Good Trade Training.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Good Trade Training.debug.xcconfig"; path = "Target Support Files/Pods-Good Trade Training/Pods-Good Trade Training.debug.xcconfig"; sourceTree = "<group>"; };
+		327707D9C4BBAECB49E5591F /* Pods_Good_Trade_Training.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Good_Trade_Training.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C116905B2CC7C193001B04A0 /* Good Trade Training.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Good Trade Training.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C116905E2CC7C193001B04A0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C11690602CC7C193001B04A0 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		C11690622CC7C193001B04A0 /* MainTapeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTapeViewController.swift; sourceTree = "<group>"; };
+		C11690672CC7C196001B04A0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C116906C2CC7C196001B04A0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C11690782CC7DB77001B04A0 /* FactoryButtonAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactoryButtonAnimation.swift; sourceTree = "<group>"; };
+		C116907A2CC7E066001B04A0 /* FactoryLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactoryLabel.swift; sourceTree = "<group>"; };
+		C116907C2CC7E078001B04A0 /* ForTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForTextField.swift; sourceTree = "<group>"; };
+		C116907E2CC7E0D8001B04A0 /* FactoryUITextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactoryUITextView.swift; sourceTree = "<group>"; };
+		C116908A2CC7E1B9001B04A0 /* ForTradindViewWEB API.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ForTradindViewWEB API.swift"; sourceTree = "<group>"; };
+		C116908E2CC7E24A001B04A0 /* TradeMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TradeMetrics.swift; sourceTree = "<group>"; };
+		C11690922CC7E34E001B04A0 /* CalendarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViewController.swift; sourceTree = "<group>"; };
+		C11690942CC7E36E001B04A0 /* RiskViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiskViewController.swift; sourceTree = "<group>"; };
+		C11690962CC7E390001B04A0 /* WatchListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchListViewController.swift; sourceTree = "<group>"; };
+		C11690982CC7E3AF001B04A0 /* ForecastViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastViewController.swift; sourceTree = "<group>"; };
+		C11690A22CC7E48B001B04A0 /* WebTrading(View)ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WebTrading(View)ViewController.swift"; sourceTree = "<group>"; };
+		C11690A42CC7E4BA001B04A0 /* AllNotesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllNotesViewController.swift; sourceTree = "<group>"; };
+		C11690A62CC7E4D2001B04A0 /* RedactNotesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedactNotesViewController.swift; sourceTree = "<group>"; };
+		C11690AE2CC7E598001B04A0 /* CitationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitationViewController.swift; sourceTree = "<group>"; };
+		C11690C52CC81E01001B04A0 /* RandomCitation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RandomCitation.swift; sourceTree = "<group>"; };
+		C11690C72CC8EFE4001B04A0 /* CitationPresent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitationPresent.swift; sourceTree = "<group>"; };
+		C11D9B502CCA3CDA00D6CAD9 /* MakeHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MakeHeader.swift; sourceTree = "<group>"; };
+		C11D9B522CCA3CF100D6CAD9 /* makeFooter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = makeFooter.swift; sourceTree = "<group>"; };
+		C11D9B542CCA975A00D6CAD9 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
+		C11D9B582CCAAF7600D6CAD9 /* BaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewController.swift; sourceTree = "<group>"; };
+		C123DEE12CE3A0B200C537FB /* Note+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Note+CoreDataClass.swift"; sourceTree = "<group>"; };
+		C123DEE22CE3A0B200C537FB /* Note+CoreDataProperties .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Note+CoreDataProperties .swift"; sourceTree = "<group>"; };
+		C123DF232CE875DA00C537FB /* MainTapeCell+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainTapeCell+CoreDataClass.swift"; sourceTree = "<group>"; };
+		C123DF242CE875DA00C537FB /* MainTapeCell+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainTapeCell+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		C123DF272CE88D6000C537FB /* RedactMainTape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedactMainTape.swift; sourceTree = "<group>"; };
+		C123DF292CEA435D00C537FB /* Animated.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Animated.swift; sourceTree = "<group>"; };
+		C16C61762D1975B800F3C7CE /* CustomCalendarCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomCalendarCell.swift; sourceTree = "<group>"; };
+		C1EFD8502CE2578700233998 /* CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataManager.swift; sourceTree = "<group>"; };
+		C1EFD8582CE26E4400233998 /* CoreDataModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = CoreDataModel.xcdatamodel; sourceTree = "<group>"; };
+		C1F63E392CD8C2B0003CAEFF /* CustomTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTableViewCell.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C11690582CC7C193001B04A0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D7700F82224ED2C65E02775 /* Pods_Good_Trade_Training.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3CE9C2136C7D12029E6900D0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				327707D9C4BBAECB49E5591F /* Pods_Good_Trade_Training.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5C5311AA8B5A9C6978B67137 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				17C1787CAC9A2CE94DF7D429 /* Pods-Good Trade Training.debug.xcconfig */,
+				0460CB366A773790E9D4B13C /* Pods-Good Trade Training.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		C11690522CC7C193001B04A0 = {
+			isa = PBXGroup;
+			children = (
+				C116905D2CC7C193001B04A0 /* Good Trade Training */,
+				C116905C2CC7C193001B04A0 /* Products */,
+				5C5311AA8B5A9C6978B67137 /* Pods */,
+				3CE9C2136C7D12029E6900D0 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		C116905C2CC7C193001B04A0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C116905B2CC7C193001B04A0 /* Good Trade Training.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C116905D2CC7C193001B04A0 /* Good Trade Training */ = {
+			isa = PBXGroup;
+			children = (
+				C123DF2B2CEA436400C537FB /* Animated */,
+				C11690B02CC7E9D0001B04A0 /* Common */,
+				C11690722CC7C5F9001B04A0 /* Models */,
+				C11690772CC7C659001B04A0 /* API Services */,
+				C11690762CC7C642001B04A0 /* FactoriersForCastomView */,
+				C11690752CC7C636001B04A0 /* Presenters */,
+				C11D9B4F2CCA3CA800D6CAD9 /* View */,
+				C11D9B572CCAAF5300D6CAD9 /* Navigator */,
+				C1F63E362CD8C299003CAEFF /* Cells */,
+				C11690742CC7C61E001B04A0 /* ViewControllers */,
+				C11690672CC7C196001B04A0 /* Assets.xcassets */,
+				C1EFD84F2CE2576000233998 /* DataCore */,
+				C116906C2CC7C196001B04A0 /* Info.plist */,
+				C11D9B542CCA975A00D6CAD9 /* Launch Screen.storyboard */,
+			);
+			path = "Good Trade Training";
+			sourceTree = "<group>";
+		};
+		C11690722CC7C5F9001B04A0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C116908E2CC7E24A001B04A0 /* TradeMetrics.swift */,
+				C11690C52CC81E01001B04A0 /* RandomCitation.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C11690742CC7C61E001B04A0 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				C11690AE2CC7E598001B04A0 /* CitationViewController.swift */,
+				C118AF502CFAE725004C9219 /* MineTape */,
+				C11690922CC7E34E001B04A0 /* CalendarViewController.swift */,
+				C118AF4C2CF9B941004C9219 /* RiskViewController */,
+				C11690962CC7E390001B04A0 /* WatchListViewController.swift */,
+				C11690982CC7E3AF001B04A0 /* ForecastViewController.swift */,
+				C11690A22CC7E48B001B04A0 /* WebTrading(View)ViewController.swift */,
+				C118AF4F2CFAE70F004C9219 /* Notes */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		C11690752CC7C636001B04A0 /* Presenters */ = {
+			isa = PBXGroup;
+			children = (
+				C11690C72CC8EFE4001B04A0 /* CitationPresent.swift */,
+			);
+			path = Presenters;
+			sourceTree = "<group>";
+		};
+		C11690762CC7C642001B04A0 /* FactoriersForCastomView */ = {
+			isa = PBXGroup;
+			children = (
+				C11690782CC7DB77001B04A0 /* FactoryButtonAnimation.swift */,
+				C116907A2CC7E066001B04A0 /* FactoryLabel.swift */,
+				C116907C2CC7E078001B04A0 /* ForTextField.swift */,
+				C116907E2CC7E0D8001B04A0 /* FactoryUITextView.swift */,
+			);
+			path = FactoriersForCastomView;
+			sourceTree = "<group>";
+		};
+		C11690772CC7C659001B04A0 /* API Services */ = {
+			isa = PBXGroup;
+			children = (
+				C116908A2CC7E1B9001B04A0 /* ForTradindViewWEB API.swift */,
+			);
+			path = "API Services";
+			sourceTree = "<group>";
+		};
+		C11690B02CC7E9D0001B04A0 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				C116905E2CC7C193001B04A0 /* AppDelegate.swift */,
+				C11690602CC7C193001B04A0 /* SceneDelegate.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		C118AF4C2CF9B941004C9219 /* RiskViewController */ = {
+			isa = PBXGroup;
+			children = (
+				C11690942CC7E36E001B04A0 /* RiskViewController.swift */,
+			);
+			path = RiskViewController;
+			sourceTree = "<group>";
+		};
+		C118AF4F2CFAE70F004C9219 /* Notes */ = {
+			isa = PBXGroup;
+			children = (
+				C11690A42CC7E4BA001B04A0 /* AllNotesViewController.swift */,
+				C11690A62CC7E4D2001B04A0 /* RedactNotesViewController.swift */,
+			);
+			path = Notes;
+			sourceTree = "<group>";
+		};
+		C118AF502CFAE725004C9219 /* MineTape */ = {
+			isa = PBXGroup;
+			children = (
+				C11690622CC7C193001B04A0 /* MainTapeViewController.swift */,
+				C123DF272CE88D6000C537FB /* RedactMainTape.swift */,
+				C1F63E392CD8C2B0003CAEFF /* CustomTableViewCell.swift */,
+			);
+			path = MineTape;
+			sourceTree = "<group>";
+		};
+		C11D9B4F2CCA3CA800D6CAD9 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				C11D9B502CCA3CDA00D6CAD9 /* MakeHeader.swift */,
+				C11D9B522CCA3CF100D6CAD9 /* makeFooter.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		C11D9B572CCAAF5300D6CAD9 /* Navigator */ = {
+			isa = PBXGroup;
+			children = (
+				C11D9B582CCAAF7600D6CAD9 /* BaseViewController.swift */,
+			);
+			path = Navigator;
+			sourceTree = "<group>";
+		};
+		C123DF2B2CEA436400C537FB /* Animated */ = {
+			isa = PBXGroup;
+			children = (
+				C123DF292CEA435D00C537FB /* Animated.swift */,
+			);
+			path = Animated;
+			sourceTree = "<group>";
+		};
+		C1EFD84F2CE2576000233998 /* DataCore */ = {
+			isa = PBXGroup;
+			children = (
+				C123DF242CE875DA00C537FB /* MainTapeCell+CoreDataProperties.swift */,
+				C123DF232CE875DA00C537FB /* MainTapeCell+CoreDataClass.swift */,
+				C123DEE12CE3A0B200C537FB /* Note+CoreDataClass.swift */,
+				C123DEE22CE3A0B200C537FB /* Note+CoreDataProperties .swift */,
+				C1EFD8502CE2578700233998 /* CoreDataManager.swift */,
+				C1EFD8572CE26E4400233998 /* CoreDataModel.xcdatamodeld */,
+			);
+			path = DataCore;
+			sourceTree = "<group>";
+		};
+		C1F63E362CD8C299003CAEFF /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				C16C61762D1975B800F3C7CE /* CustomCalendarCell.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C116905A2CC7C193001B04A0 /* Good Trade Training */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C116906F2CC7C196001B04A0 /* Build configuration list for PBXNativeTarget "Good Trade Training" */;
+			buildPhases = (
+				189C8F1F7EC78BDFEA20A951 /* [CP] Check Pods Manifest.lock */,
+				C11690572CC7C193001B04A0 /* Sources */,
+				C11690582CC7C193001B04A0 /* Frameworks */,
+				C11690592CC7C193001B04A0 /* Resources */,
+				27F3C7BD14C4F1A5819CDC2C /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Good Trade Training";
+			productName = "Good Trade Training";
+			productReference = C116905B2CC7C193001B04A0 /* Good Trade Training.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C11690532CC7C193001B04A0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					C116905A2CC7C193001B04A0 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = C11690562CC7C193001B04A0 /* Build configuration list for PBXProject "Good Trade Training" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C11690522CC7C193001B04A0;
+			productRefGroup = C116905C2CC7C193001B04A0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C116905A2CC7C193001B04A0 /* Good Trade Training */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C11690592CC7C193001B04A0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C11D9B552CCA975A00D6CAD9 /* Launch Screen.storyboard in Resources */,
+				C11690682CC7C196001B04A0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		189C8F1F7EC78BDFEA20A951 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Good Trade Training-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		27F3C7BD14C4F1A5819CDC2C /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Good Trade Training/Pods-Good Trade Training-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Good Trade Training/Pods-Good Trade Training-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Good Trade Training/Pods-Good Trade Training-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C11690572CC7C193001B04A0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C11690932CC7E34E001B04A0 /* CalendarViewController.swift in Sources */,
+				C123DF252CE875DA00C537FB /* MainTapeCell+CoreDataClass.swift in Sources */,
+				C123DF262CE875DA00C537FB /* MainTapeCell+CoreDataProperties.swift in Sources */,
+				C11690A72CC7E4D2001B04A0 /* RedactNotesViewController.swift in Sources */,
+				C16C61772D1975C400F3C7CE /* CustomCalendarCell.swift in Sources */,
+				C11690632CC7C193001B04A0 /* MainTapeViewController.swift in Sources */,
+				C116907B2CC7E066001B04A0 /* FactoryLabel.swift in Sources */,
+				C11690C62CC81E01001B04A0 /* RandomCitation.swift in Sources */,
+				C116908F2CC7E24A001B04A0 /* TradeMetrics.swift in Sources */,
+				C11690A52CC7E4BA001B04A0 /* AllNotesViewController.swift in Sources */,
+				C1EFD8512CE2578700233998 /* CoreDataManager.swift in Sources */,
+				C11690792CC7DB77001B04A0 /* FactoryButtonAnimation.swift in Sources */,
+				C11D9B592CCAAF7600D6CAD9 /* BaseViewController.swift in Sources */,
+				C11690AF2CC7E598001B04A0 /* CitationViewController.swift in Sources */,
+				C11690A32CC7E48B001B04A0 /* WebTrading(View)ViewController.swift in Sources */,
+				C11D9B512CCA3CDA00D6CAD9 /* MakeHeader.swift in Sources */,
+				C1F63E3A2CD8C2B9003CAEFF /* CustomTableViewCell.swift in Sources */,
+				C116907D2CC7E078001B04A0 /* ForTextField.swift in Sources */,
+				C123DF2A2CEA435D00C537FB /* Animated.swift in Sources */,
+				C116905F2CC7C193001B04A0 /* AppDelegate.swift in Sources */,
+				C1EFD8592CE26E4400233998 /* CoreDataModel.xcdatamodeld in Sources */,
+				C116907F2CC7E0D8001B04A0 /* FactoryUITextView.swift in Sources */,
+				C11D9B532CCA3CF100D6CAD9 /* makeFooter.swift in Sources */,
+				C11690612CC7C193001B04A0 /* SceneDelegate.swift in Sources */,
+				C11690952CC7E36E001B04A0 /* RiskViewController.swift in Sources */,
+				C11690972CC7E390001B04A0 /* WatchListViewController.swift in Sources */,
+				C123DEE32CE3A0B200C537FB /* Note+CoreDataClass.swift in Sources */,
+				C123DF282CE88D6000C537FB /* RedactMainTape.swift in Sources */,
+				C123DEE42CE3A0B200C537FB /* Note+CoreDataProperties .swift in Sources */,
+				C11690C82CC8EFE4001B04A0 /* CitationPresent.swift in Sources */,
+				C116908B2CC7E1B9001B04A0 /* ForTradindViewWEB API.swift in Sources */,
+				C11690992CC7E3AF001B04A0 /* ForecastViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C116906D2CC7C196001B04A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C116906E2CC7C196001B04A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C11690702CC7C196001B04A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 17C1787CAC9A2CE94DF7D429 /* Pods-Good Trade Training.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MF5MXG95XN;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Good Trade Training/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Trading;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				"IPHONEOS_DEPLOYMENT_TARGET[sdk=iphoneos*]" = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.6;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.0.Good-Trade-Training";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C11690712CC7C196001B04A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0460CB366A773790E9D4B13C /* Pods-Good Trade Training.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MF5MXG95XN;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Good Trade Training/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Trading;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.6;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.0.Good-Trade-Training";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C11690562CC7C193001B04A0 /* Build configuration list for PBXProject "Good Trade Training" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C116906D2CC7C196001B04A0 /* Debug */,
+				C116906E2CC7C196001B04A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C116906F2CC7C196001B04A0 /* Build configuration list for PBXNativeTarget "Good Trade Training" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C11690702CC7C196001B04A0 /* Debug */,
+				C11690712CC7C196001B04A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C1EFD8572CE26E4400233998 /* CoreDataModel.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C1EFD8582CE26E4400233998 /* CoreDataModel.xcdatamodel */,
+			);
+			currentVersion = C1EFD8582CE26E4400233998 /* CoreDataModel.xcdatamodel */;
+			path = CoreDataModel.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C11690532CC7C193001B04A0 /* Project object */;
+}

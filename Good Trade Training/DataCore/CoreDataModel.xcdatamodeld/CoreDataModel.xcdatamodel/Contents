@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="23605" systemVersion="24D60" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithSwiftData="YES" userDefinedModelVersionIdentifier="">
+    <entity name="MainTapeCell" representedClassName="MainTapeCell" syncable="YES">
+        <attribute name="allMistakes" optional="YES" attributeType="String"/>
+        <attribute name="armValue" optional="YES" attributeType="String"/>
+        <attribute name="comissionValue" optional="YES" attributeType="String"/>
+        <attribute name="data" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="drawDownRisk" optional="YES" attributeType="String"/>
+        <attribute name="drawUpProfit" optional="YES" attributeType="String"/>
+        <attribute name="factualRezaltProcent" optional="YES" attributeType="String"/>
+        <attribute name="factualRezaltValue" optional="YES" attributeType="String"/>
+        <attribute name="id" optional="YES" attributeType="String"/>
+        <attribute name="labelOnTopHeadLeftData" optional="YES" attributeType="String"/>
+        <attribute name="myDate" optional="YES" attributeType="String"/>
+        <attribute name="photo" optional="YES" attributeType="Transformable" valueTransformerName="" customClassName="[Data]"/>
+        <attribute name="possibleLossProcent" optional="YES" attributeType="String"/>
+        <attribute name="possibleLossValue" optional="YES" attributeType="String"/>
+        <attribute name="possibleRezaltProcent" optional="YES" attributeType="String"/>
+        <attribute name="possibleRezaltValue" optional="YES" attributeType="String"/>
+        <attribute name="potentialProc" optional="YES" attributeType="String"/>
+        <attribute name="priceEnterText" optional="YES" attributeType="String"/>
+        <attribute name="riskOfProfitText" optional="YES" attributeType="String"/>
+        <attribute name="riskProc" optional="YES" attributeType="String"/>
+        <attribute name="setProfitButton" optional="YES" attributeType="String"/>
+        <attribute name="setStopButton" optional="YES" attributeType="String"/>
+        <attribute name="shortLongTexFild" optional="YES" attributeType="String"/>
+        <attribute name="stopLossValue" optional="YES" attributeType="String"/>
+        <attribute name="stopProfitValue" optional="YES" attributeType="String"/>
+        <attribute name="texFildDescription" optional="YES" attributeType="String"/>
+        <attribute name="text1" optional="YES" attributeType="String"/>
+        <attribute name="textMistake" optional="YES" attributeType="String"/>
+        <attribute name="textViewEnter" optional="YES" attributeType="String"/>
+        <attribute name="textViewOut" optional="YES" attributeType="String"/>
+        <attribute name="topTextFieldHeaderCenter" optional="YES" attributeType="String"/>
+        <attribute name="topTextFieldHeaderRight" optional="YES" attributeType="String"/>
+        <attribute name="volumeEnterValue" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="Note" representedClassName="Note" syncable="YES">
+        <attribute name="data" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="id" optional="YES" attributeType="String"/>
+        <attribute name="text" optional="YES" attributeType="String"/>
+        <attribute name="title" optional="YES" attributeType="String"/>
+    </entity>
+</model>

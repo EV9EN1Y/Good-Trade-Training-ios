@@ -1,0 +1,41 @@
+# === macOS System ===
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# === Xcode ===
+build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+*.xcuserdatad/
+xcshareddata/
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.xccheckout
+
+# === Workspace (не храним) ===
+*.xcworkspace
+
+# === CocoaPods ===
+Pods/
+# Podfile.lock можно хранить, можно нет — решите сами
+# Если не хотите хранить — раскомментируйте строку ниже:
+# Podfile.lock
+
+# === Swift Package Manager ===
+.swiftpm/
+.build/
+
+# === Секреты и ключи ===
+*.p8
+*.p12
+*.mobileprovision
+*.provisionprofile
+.env
+GoogleService-Info.plist
+firebase.json
